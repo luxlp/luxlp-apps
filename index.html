@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxlp — Mobile App Developers</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #ffffff;
+      padding: 4.5rem 1.5rem 5rem;
+      text-align: center;
+    }
+
+    header .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #5eead4;
+      margin-bottom: 0.75rem;
+    }
+
+    header h1 {
+      font-size: 2.75rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1.125rem;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 820px;
+      width: 100%;
+      margin: -2.25rem auto 4rem;
+      padding: 0 1.25rem;
+      flex: 1;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      margin-bottom: 1.75rem;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    .card p {
+      color: #334155;
+      margin-bottom: 1rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .app-highlight {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1.25rem;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.35rem 1.5rem;
+      margin-top: 1.25rem;
+    }
+
+    .app-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .app-highlight h3 {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.35rem;
+    }
+
+    .app-highlight p {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 0;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .doc-link {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1.25rem 1.35rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .doc-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+      border-color: var(--accent);
+    }
+
+    .doc-link .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.3rem;
+    }
+
+    .doc-link .arrow {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .doc-link .desc {
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .contact-row {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: #334155;
+    }
+
+    .contact-row a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      padding: 1.5rem 1rem 2.5rem;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 3.25rem 1.25rem 4rem;
+      }
+      header h1 {
+        font-size: 2.15rem;
+      }
+      .card {
+        padding: 1.5rem;
+      }
+      .links-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">LuxLP LLC</div>
+    <h1>Luxlp</h1>
+    <p>Independent mobile application developers crafting lightweight, privacy-first Android utilities and digital tools.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>About Us</h2>
+      <p><strong>Luxlp</strong> (LuxLP LLC) is a software development studio focused on building practical, user-friendly mobile applications. We prioritize on-device processing, transparent data practices, and clean performance without unnecessary clutter.</p>
+
+      <div class="app-highlight">
+        <div>
+          <span class="app-badge">Android Utility</span>
+          <h3>DeviceGuard Diagnostic</h3>
+          <p>On-device hardware, storage, battery, app permission, and system security diagnostics designed to give Android users clear insights into their device health—without uploading personal data to external servers.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Legal &amp; Policies</h2>
+      <p>Review our policies and terms governing the use of Luxlp applications and services:</p>
+
+      <div class="links-grid">
+        <a class="doc-link" href="privacy-policy.html">
+          <div class="title">
+            <span>Privacy Policy</span>
+            <span class="arrow">&rarr;</span>
+          </div>
+          <div class="desc">Learn how DeviceGuard Diagnostic processes device data locally and protects your privacy.</div>
+        </a>
+
+        <a class="doc-link" href="terms-of-service.html">
+          <div class="title">
+            <span>Terms of Service</span>
+            <span class="arrow">&rarr;</span>
+          </div>
+          <div class="desc">Read the licensing terms, usage guidelines, and disclaimers for our mobile apps.</div>
+        </a>
+      </div>
+
+      <div class="contact-row">
+        Need support or have questions? Contact us at <a href="mailto:support@luxlp.com">support@luxlp.com</a>.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; LuxLP LLC &middot; All Rights Reserved</div>
+    <div style="margin-top: 0.4rem;">
+      <a href="privacy-policy.html">Privacy Policy</a> &middot;
+      <a href="terms-of-service.html">Terms of Service</a>
+    </div>
+  </footer>
+</body>
+</html>
