@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DeviceGuard Diag</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header .brand {
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5eead4;
+      margin-bottom: 0.5rem;
+    }
+
+    header h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -1.75rem auto 4rem;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    p {
+      margin-bottom: 0.85rem;
+      color: #334155;
+    }
+
+    ul {
+      padding-left: 1.35rem;
+      margin-bottom: 0.85rem;
+    }
+
+    li {
+      margin-bottom: 0.65rem;
+      color: #334155;
+    }
+
+    li strong {
+      color: #0f172a;
+    }
+
+    em {
+      font-style: italic;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    .contact-box p {
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 2.5rem 1rem;
+      }
+      header h1 {
+        font-size: 1.75rem;
+      }
+      .card {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">DeviceGuard Diag</div>
+    <h1>Privacy Policy</h1>
+  </header>
+
+  <main>
+    <div class="card">
+      <section>
+        <h2>1. Information We Collect and Process</h2>
+        <p><em>DeviceGuard Diagnostic</em> is designed to analyze your Android device locally to provide a health grade across installed apps, storage, device specifications, security status, and battery condition.</p>
+        <ul>
+          <li><strong>Device &amp; System Information:</strong> To generate accurate hardware and OS reports, the App accesses local device metadata such as device model, manufacturer, Android OS version, security patch level, CPU/RAM specifications, and battery health metrics.</li>
+          <li><strong>Installed Applications (QUERY_ALL_PACKAGES):</strong> To audit installed apps for potential security risks, outdated permissions, or storage impact, the App scans the list of packages installed on your device. This inventory is analyzed locally on your device to calculate your diagnostic grade and is <em>not</em> transmitted to external servers or sold to third parties.</li>
+          <li><strong>Storage &amp; File Metadata:</strong> The App inspects storage capacity and directory sizes to identify large files or cache buildup. It does not read, upload, or collect the personal contents of your photos, messages, or documents.</li>
+          <li><strong>Security &amp; System Settings:</strong> The App checks device security states (such as screen lock status, encryption status, USB debugging, or developer options) strictly to evaluate security posture.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. How We Use Information</h2>
+        <p>All diagnostic scanning and grading occur locally on your device. We use the accessed data solely to:</p>
+        <ul>
+          <li>Calculate and display your device’s diagnostic scores and recommendations.</li>
+          <li>Maintain app stability, diagnose crashes, and improve feature performance.</li>
+          <li>Respond to user support inquiries sent to <a href="mailto:support@luxlp.com">support@luxlp.com</a>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Data Sharing and Third-Party Services</h2>
+        <p>We do <em>not</em> sell, rent, or trade your personal information or installed app inventory to third parties.</p>
+        <p>Depending on the version of the App installed, we may use standard Google Play infrastructure services that collect limited, anonymized technical identifiers (such as crash logs or purchase tokens) governed by their own privacy policies:</p>
+        <ul>
+          <li><strong>Google Play Services &amp; Google Play Billing:</strong> Used for app distribution, licensing verification, and in-app purchases/subscriptions (if applicable).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Data Retention and Deletion</h2>
+        <p>Because <em>DeviceGuard Diagnostic</em> processes diagnostic scans locally on your device, we do not store your scan history, installed app lists, or hardware profiles on external servers.</p>
+        <ul>
+          <li>You can clear all locally stored diagnostic history or preferences at any time by clearing the App's cache/storage in your Android system settings or by uninstalling the App.</li>
+          <li>If you contact us via email for customer support, we retain your email address and correspondence only as long as necessary to resolve your request. You may request deletion of support correspondence at any time by emailing <a href="mailto:support@luxlp.com">support@luxlp.com</a>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Data Security</h2>
+        <p>We implement industry-standard security practices to protect the integrity of the App. Any communication between the App and Google Play services is encrypted in transit using Transport Layer Security (TLS).</p>
+      </section>
+
+      <section>
+        <h2>6. Children’s Privacy</h2>
+        <p><em>DeviceGuard Diagnostic</em> is a general utility application and is not directed at children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.</p>
+      </section>
+
+      <section>
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in App functionality or Google Play requirements. Any updates will be posted at this URL with a revised "Effective Date."</p>
+      </section>
+
+      <section>
+        <h2>8. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, our data practices, or your privacy rights, contact us at:</p>
+        <div class="contact-box">
+          <p><strong>LuxLP LLC</strong></p>
+          <p><strong>Email:</strong> <a href="mailto:support@luxlp.com">support@luxlp.com</a></p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      &copy; LuxLP LLC &middot; DeviceGuard Diag
+    </footer>
+  </main>
+</body>
+</html>
